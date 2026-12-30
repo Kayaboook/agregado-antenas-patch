@@ -50,6 +50,6 @@ O programa `fator_de_agregado_grupo6.py` corre sozinho. Os outros dois precisam 
 
 ## Contexto
 
-Trabalho prático de Antenas, da Licenciatura em Engenharia Eletrotécnica e das Telecomunicações da Escola Superior de Tecnologia de Castelo Branco, 2025/2026.
+Trabalho prático de Antenas, da Licenciatura em Engenharia Eletrotécnica e das Telecomunicações da Escola Superior de Tecnologia de Castelo Branco, 2025/2026. O enunciado é do docente da unidade curricular e está aqui com a sua autorização.
 
 Autores: Daizi Edwinka Asse e Echarme Kaya.
